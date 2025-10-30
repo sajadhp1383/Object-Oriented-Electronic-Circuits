@@ -1,0 +1,57 @@
+MSI r1 1
+MHI r1 1
+MSI r2 1
+STR r1 r2
+
+MSI r1 2
+MHI r1 1
+MSI r2 2
+STR r1 r2
+
+MSI r1 3
+MHI r1 1
+MSI r2 3
+STR r1 r2
+
+MSI r1 4
+MHI r1 1
+MSI r2 4
+STR r1 r2
+
+MSI r1 9
+MHI r1 128
+MSI r2 1
+MHI r2 1
+STR r1 r2
+
+MSI r1 10
+MHI r1 128
+MSI r2 0
+MHI r2 128
+STR r1 r2
+
+MSI r1 11
+MHI r1 128
+MSI r2 4
+STR r1 r2
+
+MSI r1 12
+MHI r1 128
+MSI r2 2
+STR r1 r2
+
+MSI r1 8
+MHI r1 128
+MSI r2 3
+STR r1 r2
+
+MSI r4 2
+NTD r4
+
+MSI r1 12
+MHI r1 128
+LDR r3 r1
+CMI r3 0
+BRR 0 r4
+
+JMI r5 0

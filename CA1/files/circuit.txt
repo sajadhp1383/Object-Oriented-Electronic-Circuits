@@ -1,0 +1,7 @@
+input A,B,Cin, output Sum,Cout
+XOR 5 S1 A B
+XOR 5 Sum S1 Cin
+AND 5 T1 A B
+AND 5 T2 A Cin
+AND 5 T3 B Cin
+OR 5 Cout T1 T2 T3
